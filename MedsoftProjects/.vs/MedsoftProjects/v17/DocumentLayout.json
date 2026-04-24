@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\medsoftprojects\\services\\crudservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|solutionrelative:medsoftprojects\\services\\crudservice.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\medsoftprojects\\patientform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|solutionrelative:medsoftprojects\\patientform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|c:\\users\\user\\desktop\\.net_projects\\didixnisshemdegdabrunebulilegenda\\medsoftprojects\\medsoftprojects\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|solutionrelative:medsoftprojects\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\medsoftprojects\\patientform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|solutionrelative:medsoftprojects\\patientform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\medsoftprojects\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{50FE169D-ABB7-4E1D-A3C7-DD663EAB5F04}|MedsoftProjects\\MedsoftProjects.vbproj|solutionrelative:medsoftprojects\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\PatientForm.vb",
+              "RelativeDocumentMoniker": "MedsoftProjects\\PatientForm.vb",
+              "ToolTip": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\PatientForm.vb [Design]",
+              "RelativeToolTip": "MedsoftProjects\\PatientForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-23T12:10:24.589Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Form1.vb",
+              "RelativeDocumentMoniker": "MedsoftProjects\\Form1.vb",
+              "ToolTip": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Form1.vb [Design]",
+              "RelativeToolTip": "MedsoftProjects\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-23T12:23:20.028Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientForm.vb",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\PatientForm.vb",
+              "RelativeDocumentMoniker": "MedsoftProjects\\PatientForm.vb",
+              "ToolTip": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\PatientForm.vb",
+              "RelativeToolTip": "MedsoftProjects\\PatientForm.vb",
+              "ViewState": "AQIAACcAAAAAAAAAAAAmwDoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-23T12:17:28.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Form1.vb",
+              "RelativeDocumentMoniker": "MedsoftProjects\\Form1.vb",
+              "ToolTip": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Form1.vb",
+              "RelativeToolTip": "MedsoftProjects\\Form1.vb",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAcwF8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-23T09:17:14.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrudService.vb",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Services\\CrudService.vb",
+              "RelativeDocumentMoniker": "MedsoftProjects\\Services\\CrudService.vb",
+              "ToolTip": "C:\\Users\\user\\Desktop\\.Net_Projects\\didiXnisShemdegDabrunebuliLegenda\\MedsoftProjects\\MedsoftProjects\\Services\\CrudService.vb",
+              "RelativeToolTip": "MedsoftProjects\\Services\\CrudService.vb",
+              "ViewState": "AQIAACQAAAAAAAAAAAAowE8AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-23T11:41:11.148Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
